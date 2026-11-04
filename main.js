@@ -1,6 +1,4 @@
-async (params) => {
-    async (params) => {
-        async (params) => {
+
             const botoes = document.querySelectorAll(".botao");
             const textos = document.querySelectorAll(".aba-conteudo");
             
@@ -35,11 +33,11 @@ async (params) => {
                minutos %= 60;
                horas %= 24;
 
-               return (dias + "dias" + "horas" + minutos + "minutos" + segundos + "segundos");
+               return (dias + " dias " + " horas " + minutos + " minutos " + segundos + " segundos ");
     
                
     
     
             }
     
-}
+
